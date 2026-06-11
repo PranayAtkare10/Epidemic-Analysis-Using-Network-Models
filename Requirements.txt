@@ -1,0 +1,6 @@
+numpy>=1.22.0
+pandas>=1.4.0
+matplotlib>=3.5.0
+networkx>=2.8.0
+notebook>=6.4.0
+beautifulsoup4>=4.11.0
